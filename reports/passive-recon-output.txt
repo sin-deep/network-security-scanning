@@ -1,0 +1,13 @@
+=== Task 2 Passive Recon Report ===
+Target Domain: example.com
+Date: Sat, Dec 26, 2026 10:21:04 AM
+
+--- NSLOOKUP ---
+Server:  UnKnown
+Address:  10.231.238.109
+
+Name:    example.com
+Addresses:  2606:4700:8d95:72db:f20c:f87:ef6b:ff98
+	  104.20.23.154
+	  172.66.147.243
+
